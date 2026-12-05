@@ -302,8 +302,8 @@ export default function Home() {
         <section className="border-y border-white/5 bg-[#111111] px-5 py-20 text-center">
           <Lightbulb className="mx-auto mb-5 text-amber-400" size={35} />
           <p className="mx-auto max-w-4xl text-2xl font-semibold leading-relaxed md:text-4xl">
-            "Turning curiosity into code, and ideas into{" "}
-            <span className="text-amber-400">possibilities.</span>"
+            &quot;Turning curiosity into code, and ideas into{" "}
+            <span className="text-amber-400">possibilities.</span>&quot;
           </p>
         </section>
         
