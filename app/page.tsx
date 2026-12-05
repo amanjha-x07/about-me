@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import {
   ArrowDown, ArrowUpRight, BrainCircuit, Code2, Github, Linkedin,
   Menu, X, Sparkles, Cpu, Layers3, Lightbulb, Workflow, ShieldCheck,
