@@ -79,3 +79,19 @@
 .skills-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 @media(max-width:900px){.site-header{width:calc(100% - 28px);padding:9px 14px}.desktop-nav{gap:10px}.desktop-nav a{font-size:8px}.hero{min-height:auto;gap:35px;padding-top:125px}.hero-visual{flex-basis:38%;width:38%;min-height:380px}.hero-portrait{width:240px;height:240px}.profile-ring-one{width:310px;height:310px}.profile-ring-two{width:345px;height:345px}.hero h1{font-size:clamp(45px,6vw,64px)}}
 @media(max-width:680px){.site-header{top:10px;height:58px}.desktop-nav{display:none}.hero{display:flex;flex-direction:column;align-items:stretch;gap:15px;padding-top:100px;padding-bottom:75px}.hero-visual{order:0;flex:0 0 auto;width:100%;min-height:350px;margin:0}.hero-copy{order:1}.hero-portrait{width:220px;height:220px}.profile-ring-one{width:285px;height:285px}.profile-ring-two{width:315px;height:315px}.profile-float-top{top:28px;left:2px}.profile-float-bottom{right:0;bottom:60px}.profile-chip{bottom:20px}.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-card{min-height:120px}.hero h1{font-size:clamp(54px,14vw,76px)}}
+
+/* Reference details: dual typewriter hero + animated motto */
+.hero-copy{max-width:620px}
+.hero-greeting{font-size:18px;letter-spacing:.02em}
+.hero-role{display:flex;align-items:center;flex-wrap:wrap;gap:10px;min-height:34px;margin-top:14px;font-size:17px;color:var(--muted)}
+.role-prefix{font-size:15px;color:var(--muted);letter-spacing:.08em}
+.typewriter-text{display:inline-block;min-width:210px;color:var(--bright);font-weight:750;text-shadow:0 0 28px rgba(242,173,67,.22)}
+.type-caret,.motto-caret{display:inline-block;width:2px;height:1.05em;margin-left:4px;vertical-align:-.12em;background:var(--bright);animation:caretBlink .8s steps(2,start) infinite}
+@keyframes caretBlink{to{opacity:0}}
+.hero-bio-lines{display:grid;gap:8px;max-width:570px}
+.hero-bio-lines p{margin:0}
+.motto-inner{min-height:280px;justify-content:center;text-align:center}
+.motto-animated-line{font-size:clamp(32px,5vw,58px);font-weight:350;line-height:1.2}
+.motto-animated-line>span{display:inline-block;min-width:220px;text-align:left;font-weight:800;color:transparent;background:linear-gradient(120deg,var(--gold),var(--bright),#f97316);background-clip:text;-webkit-background-clip:text}
+.motto-caret{background:var(--bright);height:.9em}
+@media(max-width:680px){.hero-visual{order:0}.hero-copy{order:1}.hero-role{font-size:15px}.typewriter-text{min-width:190px}.motto-inner{min-height:220px}.motto-animated-line>span{min-width:165px}}
