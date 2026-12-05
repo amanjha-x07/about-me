@@ -102,3 +102,9 @@
 .back-to-top:hover{background:rgba(242,173,67,.15);border-color:var(--bright);box-shadow:0 0 28px rgba(242,173,67,.2)}
 .back-to-top svg{transform:rotate(45deg)}
 @media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}
+
+/* Animated skill orbit — decorative only, not a proficiency score */
+.skill-icon.skill-ring{position:relative;isolation:isolate}
+.skill-icon.skill-ring::after{content:"";position:absolute;inset:-7px;border:1px dashed rgba(242,173,67,.42);border-radius:50%;pointer-events:none;animation:skillOrbit 13s linear infinite}
+.skill-card:hover .skill-icon.skill-ring::after{border-color:var(--bright);animation-duration:5s}
+@keyframes skillOrbit{to{transform:rotate(360deg)}}
