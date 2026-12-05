@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect, useState } from "react";
@@ -298,7 +297,7 @@ export default function Home() {
             <span className="text-amber-400">possibilities.</span>"
           </p>
         </section>
-
+        
         {/* Skills */}
         <section id="skills" className="px-5 py-28 md:px-10">
           <div className="mx-auto max-w-7xl">
@@ -486,4 +485,69 @@ export default function Home() {
                 </div>
               ))}
             </div>
-          </div
+          </div>
+        </section>
+
+        {/* Contact */}
+        <section id="contact" className="px-5 py-28 text-center md:px-10">
+          <div className="mx-auto max-w-3xl">
+            <p className="mb-3 text-sm font-bold uppercase tracking-[0.3em] text-amber-400">
+              Get In Touch
+            </p>
+            <h2 className="text-4xl font-black md:text-6xl">
+              Let's Build Something{" "}
+              <span className="text-amber-400">Meaningful.</span>
+            </h2>
+            <p className="mx-auto mt-6 max-w-xl leading-8 text-neutral-400">
+              Interested in technology, AI, or meaningful projects?
+              Feel free to connect with me.
+            </p>
+
+            <a
+              href="https://www.linkedin.com/in/aman-kumar-jha07/"
+              target="_blank"
+              rel="noreferrer"
+              className="mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-amber-400 to-orange-500 px-8 py-4 font-bold text-black transition hover:scale-105"
+            >
+              Let's Connect <ArrowUpRight size={19} />
+            </a>
+          </div>
+        </section>
+
+        {/* Footer */}
+        <footer className="border-t border-white/10 px-5 py-8 md:px-10">
+          <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 text-center sm:flex-row">
+            <a href="#home" className="text-2xl font-black">
+              A<span className="text-amber-400">.</span>
+            </a>
+            <p className="text-sm text-neutral-500">
+              © {new Date().getFullYear()} Aman Kumar Jha. All rights reserved.
+            </p>
+            <div className="flex gap-5">
+              <a
+                href="https://github.com/amanjha-x07"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="GitHub"
+                className="text-neutral-400 hover:text-amber-400"
+              >
+                <Github size={20} />
+              </a>
+              <a
+                href="https://www.linkedin.com/in/aman-kumar-jha07/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn"
+                className="text-neutral-400 hover:text-amber-400"
+              >
+                <Linkedin size={20} />
+              </a>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </>
+  );
+}
+
+        
