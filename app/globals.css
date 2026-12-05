@@ -95,3 +95,10 @@
 .motto-animated-line>span{display:inline-block;min-width:220px;text-align:left;font-weight:800;color:transparent;background:linear-gradient(120deg,var(--gold),var(--bright),#f97316);background-clip:text;-webkit-background-clip:text}
 .motto-caret{background:var(--bright);height:.9em}
 @media(max-width:680px){.hero-visual{order:0}.hero-copy{order:1}.hero-role{font-size:15px}.typewriter-text{min-width:190px}.motto-inner{min-height:220px}.motto-animated-line>span{min-width:165px}}
+
+/* Scroll feedback and quick navigation */
+.scroll-progress{position:fixed;z-index:120;top:0;left:0;right:0;height:3px;transform-origin:0 50%;background:linear-gradient(90deg,#c77b24,#ffd17a,#fff0c4);box-shadow:0 0 14px rgba(242,173,67,.5);pointer-events:none}
+.back-to-top{position:fixed;z-index:80;right:clamp(16px,3vw,34px);bottom:clamp(18px,3vw,34px);width:48px;height:48px;display:grid;place-items:center;border:1px solid rgba(242,173,67,.48);border-radius:14px;background:rgba(15,16,19,.92);color:var(--bright);box-shadow:0 8px 28px rgba(0,0,0,.38);backdrop-filter:blur(14px);cursor:pointer;transform:rotate(-45deg);transition:background .2s,border-color .2s,box-shadow .2s}
+.back-to-top:hover{background:rgba(242,173,67,.15);border-color:var(--bright);box-shadow:0 0 28px rgba(242,173,67,.2)}
+.back-to-top svg{transform:rotate(45deg)}
+@media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}
