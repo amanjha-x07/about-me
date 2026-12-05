@@ -248,6 +248,15 @@ export default function Home() {
         {/* About */}
         <section id="about" className="px-5 py-28 md:px-10">
           <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-2">
+            <div className="flex items-center justify-center">
+  <div className="h-[350px] w-[280px] overflow-hidden rounded-3xl border-2 border-amber-400/40 shadow-[0_0_40px_rgba(245,158,11,0.15)]">
+    <img
+      src="/IMG_20261130_182528.jpg"
+      alt="Aman Jha"
+      className="h-full w-full object-cover"
+    />
+  </div>
+</div>
             <div>
               <p className="mb-3 text-sm font-bold uppercase tracking-[0.3em] text-amber-400">
                 Discover My Story
