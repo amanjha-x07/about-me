@@ -53,7 +53,7 @@ function Typewriter() {
 
   useEffect(() => {
     const word = words[wordIndex];
-    const delay = deleting ? 38 : text === word ? 1350 : 85;
+    const delay = deleting ? 60 : text === word ? 2500 : 120;
     const timer = window.setTimeout(() => {
       if (!deleting && text === word) setDeleting(true);
       else if (deleting && text.length === 0) {
@@ -77,7 +77,7 @@ function MottoTypewriter() {
 
   useEffect(() => {
     const word = words[wordIndex];
-    const delay = deleting ? 55 : text === word ? 1900 : 125;
+    const delay = deleting ? 75 : text === word ? 2000 : 150;
     const timer = window.setTimeout(() => {
       if (!deleting && text === word) setDeleting(true);
       else if (deleting && text.length === 0) {
@@ -138,7 +138,7 @@ export default function Home() {
   const [activeFaq, setActiveFaq] = useState<number | null>(0);
 
   useEffect(() => {
-    const timer = window.setTimeout(() => setLoading(false), 900);
+    const timer = window.setTimeout(() => setLoading(false), 1500);
     return () => window.clearTimeout(timer);
   }, []);
 
