@@ -46,7 +46,7 @@ const faqs = [
 ];
 
 function Typewriter() {
-  const words = ["AI & ML Student", "Aspiring AI Engineer", "Learning AI & Machine Learning"];
+  const words = ["AI & ML Student", "Aspiring AI Engineer", "AI Enthusiast", "Learning Python & Java"];
   const [wordIndex, setWordIndex] = useState(0);
   const [text, setText] = useState("");
   const [deleting, setDeleting] = useState(false);
@@ -69,6 +69,29 @@ function Typewriter() {
   return <span className="typewriter-text">{text}<i className="type-caret" /></span>;
 }
 
+function MottoTypewriter() {
+  const words = ["curiosity", "purpose", "consistency", "creativity"];
+  const [wordIndex, setWordIndex] = useState(0);
+  const [text, setText] = useState("");
+  const [deleting, setDeleting] = useState(false);
+
+  useEffect(() => {
+    const word = words[wordIndex];
+    const delay = deleting ? 55 : text === word ? 1900 : 125;
+    const timer = window.setTimeout(() => {
+      if (!deleting && text === word) setDeleting(true);
+      else if (deleting && text.length === 0) {
+        setDeleting(false);
+        setWordIndex((v) => (v + 1) % words.length);
+      } else {
+        setText(deleting ? word.slice(0, text.length - 1) : word.slice(0, text.length + 1));
+      }
+    }, delay);
+    return () => window.clearTimeout(timer);
+  }, [text, deleting, wordIndex]);
+
+  return <>{text}<i className="motto-caret" /></>;
+}
 function SectionHeading({ eyebrow, title, accent, description }: {
   eyebrow: string; title: string; accent: string; description: string;
 }) {
@@ -140,11 +163,13 @@ export default function Home() {
                 Aman Kumar<br /><span>Jha<span className="hero-period">.</span></span>
               </motion.h1>
               <motion.div className="hero-role" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.25 }}>
-                <span>I&apos;m an</span><Typewriter />
+                <span className="role-prefix">AI &amp; ML •</span><Typewriter />
               </motion.div>
-              <motion.p className="hero-description" initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.35 }}>
-                I enjoy turning ideas into useful digital experiences. I&apos;m learning to build clean, responsive applications, exploring AI integration, and solving real problems through technology.
-              </motion.p>
+              <motion.div className="hero-description hero-bio-lines" initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.35 }}>
+                <p>Studying Artificial Intelligence and Machine Learning at IES College of Technology, Bhopal.</p>
+                <p>Curious about Python, Java, modern web technologies, and practical AI applications.</p>
+                <p>Focused on strong fundamentals, building useful things, and improving one step at a time.</p>
+              </motion.div>
               <motion.div className="hero-actions" initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.48 }}>
                 <a className="button-primary" href="#contact">Get in touch <ArrowUpRight size={17} /></a>
                 <a className="button-ghost" href="#skills">Explore skills <ArrowDown size={16} /></a>
@@ -175,7 +200,7 @@ export default function Home() {
           <section className="motto-band" id="motto">
             <div className="section-wrap motto-inner">
               <span className="motto-tag">MY MOTTO</span>
-              <p>Build with curiosity.<br /><span>Create with purpose.</span></p>
+              <p className="motto-animated-line">Build with <span><MottoTypewriter /></span></p>
               <small>LEARN • BUILD • IMPROVE — {new Date().getFullYear()}</small>
             </div>
           </section>
