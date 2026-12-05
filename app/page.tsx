@@ -32,10 +32,10 @@ const services = [
 ];
 
 const journey = [
-  { n: "01", title: "Started with the fundamentals", tag: "FOUNDATION", text: "Building a base in programming, logic and problem-solving through consistent practice." },
+  { n: "01", title: "Started with the fundamentals", tag: "FOUNDATION", text: "Building a foundation in programming, logic and problem-solving through regular practice." },
   { n: "02", title: "Exploring frontend development", tag: "WEB DEVELOPMENT", text: "Learning how interfaces work with React, TypeScript and the tools used to build for the web." },
   { n: "03", title: "Learning backend & databases", tag: "BACKEND", text: "Exploring Node.js, Firebase and how applications manage data and communicate with services." },
-  { n: "04", title: "Growing towards AI engineering", tag: "LONG-TERM DIRECTION", text: "Studying AI and Machine Learning while building projects that connect software with useful AI features." }
+  { n: "04", title: "Growing towards AI engineering", tag: "LONG-TERM DIRECTION", text: "Studying Artificial Intelligence and Machine Learning, with the long-term aim of becoming an AI Engineer." }
 ];
 
 const faqs = [
@@ -46,7 +46,7 @@ const faqs = [
 ];
 
 function Typewriter() {
-  const words = ["AI & ML Student", "Aspiring AI Engineer", "Building StudyMate AI"];
+  const words = ["AI & ML Student", "Aspiring AI Engineer", "Learning AI & Machine Learning"];
   const [wordIndex, setWordIndex] = useState(0);
   const [text, setText] = useState("");
   const [deleting, setDeleting] = useState(false);
@@ -147,12 +147,14 @@ export default function Home() {
               </motion.p>
               <motion.div className="hero-actions" initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.48 }}>
                 <a className="button-primary" href="#contact">Get in touch <ArrowUpRight size={17} /></a>
-                <a className="button-ghost" href="#projects">View work <ArrowDown size={16} /></a>
+                <a className="button-ghost" href="#skills">Explore skills <ArrowDown size={16} /></a>
               </motion.div>
               <motion.div className="hero-socials" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.6 }}>
                 <span>FIND ME ON</span>
                 <a href="https://github.com/amanjha-x07" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={19} /></a>
                 <a href="https://www.linkedin.com/in/aman-kumar-jha07/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={19} /></a>
+                <a href="https://devpost.com/amanj8547" target="_blank" rel="noreferrer" aria-label="Devpost"><ExternalLink size={19} /></a>
+                <a href="https://www.kaggle.com/amanjhax007" target="_blank" rel="noreferrer" aria-label="Kaggle"><BrainCircuit size={19} /></a>
               </motion.div>
             </div>
 
@@ -179,7 +181,7 @@ export default function Home() {
           </section>
 
           <section className="stats-section section-wrap" aria-label="At a glance">
-            <div className="stat-card"><span className="stat-icon"><Rocket size={19} /></span><strong>01</strong><small>Featured project</small></div>
+            <div className="stat-card"><span className="stat-icon"><Rocket size={19} /></span><strong>2026</strong><small>Learning & building</small></div>
             <div className="stat-card"><span className="stat-icon"><BrainCircuit size={19} /></span><strong>AI + ML</strong><small>Study focus</small></div>
             <div className="stat-card"><span className="stat-icon"><Blocks size={19} /></span><strong>08</strong><small>Tools &amp; technologies explored</small></div>
             <div className="stat-card"><span className="stat-icon"><BookOpen size={19} /></span><strong>Always</strong><small>Learning mindset</small></div>
@@ -219,29 +221,6 @@ export default function Home() {
                 })}
               </div>
             </div>
-          </section>
-
-          <section className="projects-section section-wrap" id="projects">
-            <SectionHeading eyebrow="FEATURED BUILD" title="Ideas made" accent="real." description="A project built around a simple belief: learning should feel more accessible." />
-            <motion.article className="project-card" initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.15 }}>
-              <div className="project-visual">
-                <div className="project-window">
-                  <div className="window-bar"><i /><i /><i /><small>STUDYMATE AI</small></div>
-                  <div className="mock-content">
-                    <div className="mock-side"><i /><i /><i /><i /></div>
-                    <div className="mock-main"><b>Hello, learner<span>.</span></b><small>What would you like to understand today?</small><div className="mock-prompt">Ask anything or upload a question... <ArrowUpRight size={15} /></div><div className="mock-tools"><i>Explain</i><i>Solve</i><i>Smart Notes</i><i>Quiz</i></div></div>
-                  </div>
-                </div>
-                <div className="project-orbit project-orbit-one" /><div className="project-orbit project-orbit-two" />
-              </div>
-              <div className="project-info">
-                <p className="project-kicker"><i className="status-dot" /> FEATURED PROJECT</p>
-                <h3>StudyMate <span>AI.</span></h3>
-                <p className="project-description">A multilingual AI-powered learning assistant designed to help students understand concepts, solve questions, create smart notes, take quizzes and practice adaptively.</p>
-                <div className="project-tags"><span>React</span><span>TypeScript</span><span>Gemini AI</span><span>Firebase</span><span>Node.js</span></div>
-                <a className="button-primary project-button" href="https://github.com/amanjha-x07/studymate-ai-project" target="_blank" rel="noreferrer">View project <ExternalLink size={16} /></a>
-              </div>
-            </motion.article>
           </section>
 
           <section className="timeline-section section-wrap" id="timeline">
@@ -294,6 +273,8 @@ export default function Home() {
           <div className="footer-right">
             <a href="https://github.com/amanjha-x07" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={17} /></a>
             <a href="https://www.linkedin.com/in/aman-kumar-jha07/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={17} /></a>
+            <a href="https://devpost.com/amanj8547" target="_blank" rel="noreferrer" aria-label="Devpost"><ExternalLink size={17} /></a>
+            <a href="https://www.kaggle.com/amanjhax007" target="_blank" rel="noreferrer" aria-label="Kaggle"><BrainCircuit size={17} /></a>
             <span>© {new Date().getFullYear()} Aman Jha</span>
           </div>
         </footer>
