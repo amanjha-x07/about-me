@@ -147,7 +147,7 @@ export default function Home() {
       <AnimatePresence>
         {loading && (
           <motion.div className="loading-screen" initial={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.5 }}>
-            <motion.div className="loader-orbit" animate={{ rotate: 360 }} transition={{ duration: 2.4, repeat: Infinity, ease: "linear" }}>
+            <motion.div className="loader-orbit" animate={{ rotate: 360, scale: [1, 1.12, 1] }} transition={{ duration: 2.4, repeat: Infinity, ease: "linear" }}>
               <span>A</span>
             </motion.div>
             <p>AMAN <b>JHA</b></p>
@@ -217,6 +217,7 @@ export default function Home() {
               <div className="profile-glow" />
               <div className="profile-ring profile-ring-one" />
               <div className="profile-ring profile-ring-two" />
+              <div className="profile-ring profile-ring-three" />
               <div className="hero-portrait">
                 <img src="/IMG_20261130_182528.jpg" alt="Aman Kumar Jha" />
               </div>
