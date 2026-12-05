@@ -52,3 +52,30 @@
 @media(max-width:900px){.hero-visual{min-height:430px}.profile-ring-one{width:340px;height:340px}.profile-ring-two{width:370px;height:370px}.hero-portrait{width:250px;height:250px}.stats-section{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:680px){.hero{display:grid;grid-template-columns:1fr;padding-top:70px}.hero-visual{min-height:365px;width:100%;margin-top:12px}.profile-ring-one{width:290px;height:290px}.profile-ring-two{width:320px;height:320px}.hero-portrait{width:218px;height:218px}.profile-float-top{top:28px;left:0}.profile-float-bottom{right:0;bottom:70px}.profile-chip{bottom:28px}.stats-section{padding-top:18px;padding-bottom:18px;gap:9px}.stat-card{min-height:112px;padding:16px}.stat-card strong{font-size:22px}.services-section{padding:80px 0}.services-grid{grid-template-columns:1fr}.service-card{min-height:190px;padding:23px}.timeline-section{padding:80px 0}.scroll-cue{bottom:24px}}
 @media(max-width:380px){.profile-ring-one{width:260px;height:260px}.profile-ring-two{width:285px;height:285px}.hero-portrait{width:195px;height:195px}.profile-float{font-size:7px;padding:9px}.stat-card{padding:13px}.stat-card small{font-size:9px}}
+
+/* About Me refinement: closer to the supplied Hami reference structure */
+.site-header{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:60;width:min(95%,1120px);height:auto;min-height:62px;padding:10px 22px;border:1px solid rgba(255,255,255,.09);border-radius:18px;background:rgba(10,10,10,.82);backdrop-filter:blur(22px);box-shadow:0 8px 32px rgba(0,0,0,.35)}
+.site-shell{padding-top:0}
+.desktop-nav{gap:clamp(12px,2vw,25px)}
+.desktop-nav a{font-size:10px;letter-spacing:.13em;text-transform:uppercase}
+.hero{min-height:760px;display:flex;flex-direction:row;align-items:center;gap:clamp(42px,7vw,100px);padding-top:125px;padding-bottom:90px}
+.hero-visual{order:0;flex:0 0 40%;width:40%;min-height:470px;margin:0;transform:none}
+.hero-copy{order:1;flex:1;min-width:0}
+.hero-portrait{width:min(100%,330px);height:330px;border-radius:22px;padding:8px}
+.hero-portrait img{border-radius:15px;object-position:center 30%}
+.profile-ring-one{width:410px;height:410px;border-radius:28px}
+.profile-ring-two{width:450px;height:450px;border-radius:32px}
+.profile-glow{width:330px;height:330px;border-radius:30px}
+.profile-chip{bottom:44px}
+.profile-float-top{top:38px;left:-8px}
+.profile-float-bottom{right:-20px;bottom:70px}
+.hero h1{font-size:clamp(54px,6vw,82px)}
+.hero-socials a{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.035);transition:.25s}
+.hero-socials a:hover{transform:translateY(-4px);border-color:rgba(242,173,67,.5);color:var(--bright)}
+.skill-card{min-height:135px;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px}
+.skill-icon.skill-ring{width:76px;height:76px;border-radius:50%;border:1px solid rgba(242,173,67,.35);box-shadow:0 0 0 7px rgba(242,173,67,.04),inset 0 0 22px rgba(242,173,67,.08)}
+.skill-card h3{font-size:13px}
+.skill-card p{font-size:10px}
+.skills-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.site-header{width:calc(100% - 28px);padding:9px 14px}.desktop-nav{gap:10px}.desktop-nav a{font-size:8px}.hero{min-height:auto;gap:35px;padding-top:125px}.hero-visual{flex-basis:38%;width:38%;min-height:380px}.hero-portrait{width:240px;height:240px}.profile-ring-one{width:310px;height:310px}.profile-ring-two{width:345px;height:345px}.hero h1{font-size:clamp(45px,6vw,64px)}}
+@media(max-width:680px){.site-header{top:10px;height:58px}.desktop-nav{display:none}.hero{display:flex;flex-direction:column;align-items:stretch;gap:15px;padding-top:100px;padding-bottom:75px}.hero-visual{order:0;flex:0 0 auto;width:100%;min-height:350px;margin:0}.hero-copy{order:1}.hero-portrait{width:220px;height:220px}.profile-ring-one{width:285px;height:285px}.profile-ring-two{width:315px;height:315px}.profile-float-top{top:28px;left:2px}.profile-float-bottom{right:0;bottom:60px}.profile-chip{bottom:20px}.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-card{min-height:120px}.hero h1{font-size:clamp(54px,14vw,76px)}}
