@@ -135,11 +135,19 @@ function SectionHeading({ eyebrow, title, accent, description }: {
 export default function Home() {
   const [loading, setLoading] = useState(true);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const [activeFaq, setActiveFaq] = useState<number | null>(0);
 
   useEffect(() => {
     const timer = window.setTimeout(() => setLoading(false), 1500);
     return () => window.clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 80);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   return (
@@ -164,7 +172,7 @@ export default function Home() {
         <div className="ambient ambient-two" />
         <div className="grid-overlay" />
 
-        <header className="site-header">
+        <header className={"site-header " + (scrolled ? "header-scrolled" : "")}>
           <a className="brand" href="#home"><span className="brand-mark">A</span><span>AMAN<span className="brand-accent">.</span></span></a>
           <nav className="desktop-nav">
             {nav.map(([label, href]) => <a key={label} href={href}>{label}</a>)}
