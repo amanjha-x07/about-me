@@ -151,7 +151,8 @@ export default function Home() {
               <span>A</span>
             </motion.div>
             <p>AMAN <b>JHA</b></p>
-            <div className="loader-line"><i /></div>
+            <small className="loader-caption">Loading...</small>
+            <div className="loader-dots"><i /><i /><i /></div>
           </motion.div>
         )}
       </AnimatePresence>
