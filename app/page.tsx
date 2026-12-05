@@ -92,6 +92,34 @@ function MottoTypewriter() {
 
   return <>{text}<i className="motto-caret" /></>;
 }
+function ScrollProgress() {
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, { stiffness: 100, damping: 30, restDelta: 0.001 });
+  return <motion.div className="scroll-progress" style={{ scaleX }} aria-hidden="true" />;
+}
+
+function BackToTop() {
+  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    const update = () => setVisible(window.scrollY > 520);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, []);
+  return (
+    <AnimatePresence>
+      {visible && (
+        <motion.button className="back-to-top" type="button" aria-label="Back to top"
+          initial={{ opacity: 0, y: 12, scale: 0.9 }} animate={{ opacity: 1, y: 0, scale: 1 }}
+          exit={{ opacity: 0, y: 12, scale: 0.9 }} transition={{ duration: 0.2 }}
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
+          <ArrowUpRight size={19} />
+        </motion.button>
+      )}
+    </AnimatePresence>
+  );
+}
+
 function SectionHeading({ eyebrow, title, accent, description }: {
   eyebrow: string; title: string; accent: string; description: string;
 }) {
@@ -129,6 +157,8 @@ export default function Home() {
       </AnimatePresence>
 
       <div className="site-shell">
+        <ScrollProgress />
+        <BackToTop />
         <div className="ambient ambient-one" />
         <div className="ambient ambient-two" />
         <div className="grid-overlay" />
