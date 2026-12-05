@@ -170,6 +170,7 @@ export default function Home() {
         <BackToTop />
         <div className="ambient ambient-one" />
         <div className="ambient ambient-two" />
+        <div className="ambient ambient-three" />
         <div className="grid-overlay" />
 
         <header className={"site-header " + (scrolled ? "header-scrolled" : "")}>
@@ -178,7 +179,7 @@ export default function Home() {
             {nav.map(([label, href]) => <a key={label} href={href}>{label}</a>)}
           </nav>
           <a className="header-cta" href="#contact">Let&apos;s connect <ArrowUpRight size={15} /></a>
-          <button className="mobile-menu-button" onClick={() => setMenuOpen(v => !v)} aria-label="Toggle navigation">
+          <button className="mobile-menu-button" onClick={() => setMenuOpen(v => !v)} aria-label="Toggle navigation" aria-expanded={menuOpen}>
             {menuOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
         </header>
