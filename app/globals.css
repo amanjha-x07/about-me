@@ -192,3 +192,17 @@
   .timeline-marker{width:44px;height:44px}
   .faq-item{padding:0 14px}
 }
+
+
+/* Navigation and hover details */
+.site-header{background:rgba(10,10,10,.68);box-shadow:none;transition:background .35s,box-shadow .35s,border-color .35s}
+.site-header.header-scrolled{background:rgba(10,10,10,.94);box-shadow:0 8px 32px rgba(0,0,0,.5);border-color:rgba(242,173,67,.16)}
+.desktop-nav a{position:relative;padding:8px 0}
+.desktop-nav a::after{content:"";position:absolute;left:0;bottom:1px;width:0;height:1px;background:var(--gold);transition:width .28s ease}
+.desktop-nav a:hover::after,.desktop-nav a:focus-visible::after{width:100%}
+.hero-portrait{transition:transform .7s ease,box-shadow .7s ease}
+.hero-visual:hover .hero-portrait{transform:scale(1.045);box-shadow:0 0 0 12px rgba(242,173,67,.045),0 0 85px rgba(242,173,67,.24)}
+.button-primary{position:relative;overflow:hidden}
+.button-primary::after{content:"";position:absolute;inset:0;transform:translateX(-120%);background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transition:transform .7s ease}
+.button-primary:hover::after{transform:translateX(120%)}
+@media(prefers-reduced-motion:reduce){.hero-portrait,.button-primary::after{transition:none}}
