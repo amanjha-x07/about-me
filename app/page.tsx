@@ -101,7 +101,7 @@ export default function Home() {
               href="#contact"
               className="hidden rounded-full border border-amber-400/50 px-5 py-2 text-sm text-amber-300 transition hover:bg-amber-400 hover:text-black md:block"
             >
-              Let's Connect <ArrowUpRight className="ml-1 inline" size={15} />
+              Let&apos;s Connect <ArrowUpRight className="ml-1 inline" size={15} />
             </a>
 
             <button
@@ -149,7 +149,7 @@ export default function Home() {
               </div>
 
               <p className="mb-3 text-lg text-neutral-400">
-                Hello, I'm
+                Hello, I&apos;m
               </p>
 
               <h1 className="text-5xl font-black leading-tight tracking-tight sm:text-6xl lg:text-7xl">
@@ -269,7 +269,7 @@ export default function Home() {
 
             <div className="space-y-5 leading-8 text-neutral-400">
               <p>
-                I'm an Artificial Intelligence and Machine Learning student
+                I&apos;m an Artificial and Machine Learning student
                 at IES College of Technology, Bhopal.
               </p>
               <p>
@@ -280,7 +280,7 @@ export default function Home() {
               </p>
               <p>
                 I believe in learning by building, improving through
-                practice, and staying curious about what's possible.
+                practice, and staying curious about what&apos;s possible.
               </p>
 
               <div className="flex items-center gap-4 rounded-2xl border border-amber-400/20 bg-amber-400/5 p-5">
@@ -349,7 +349,7 @@ export default function Home() {
           <div className="mx-auto max-w-7xl">
             <div className="mb-14">
               <p className="mb-3 text-sm font-bold uppercase tracking-[0.3em] text-amber-400">
-                What I'm Building
+                What I&apos;m Building
               </p>
               <h2 className="text-4xl font-black md:text-5xl">
                 Featured <span className="text-amber-400">Project.</span>
@@ -504,7 +504,7 @@ export default function Home() {
               Get In Touch
             </p>
             <h2 className="text-4xl font-black md:text-6xl">
-              Let's Build Something{" "}
+              Let&apos;s Build Something{" "}
               <span className="text-amber-400">Meaningful.</span>
             </h2>
             <p className="mx-auto mt-6 max-w-xl leading-8 text-neutral-400">
@@ -518,7 +518,7 @@ export default function Home() {
               rel="noreferrer"
               className="mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-amber-400 to-orange-500 px-8 py-4 font-bold text-black transition hover:scale-105"
             >
-              Let's Connect <ArrowUpRight size={19} />
+              Let&apos;s Connect <ArrowUpRight size={19} />
             </a>
           </div>
         </section>
