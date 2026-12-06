@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import {
   ArrowDown, ArrowUpRight, BrainCircuit, Code2, Github, Linkedin,
-  Menu, X, Sparkles, Cpu, Layers3, Lightbulb, Workflow, ShieldCheck,
+  Menu, X, Sparkles, Cpu, Layers3, Lightbulb, Workflow, ShieldCheck, CircleHelp,
   Terminal, ChevronDown, GraduationCap, Rocket, Blocks, MessageCircle,
   BookOpen, GitBranch, ExternalLink
 } from "lucide-react";
@@ -32,10 +32,10 @@ const services = [
 ];
 
 const journey = [
-  { n: "01", title: "Started with the fundamentals", tag: "FOUNDATION", text: "Building a foundation in programming, logic and problem-solving through regular practice." },
-  { n: "02", title: "Exploring frontend development", tag: "WEB DEVELOPMENT", text: "Learning how interfaces work with React, TypeScript and the tools used to build for the web." },
-  { n: "03", title: "Learning backend & databases", tag: "BACKEND", text: "Exploring Node.js, Firebase and how applications manage data and communicate with services." },
-  { n: "04", title: "Growing towards AI engineering", tag: "LONG-TERM DIRECTION", text: "Studying Artificial Intelligence and Machine Learning, with the long-term aim of becoming an AI Engineer." }
+  { n: "1", title: "Started with the fundamentals", tag: "FOUNDATION", text: "Building a foundation in programming, logic and problem-solving through regular practice." },
+  { n: "2", title: "Exploring frontend development", tag: "WEB DEVELOPMENT", text: "Learning how interfaces work with React, TypeScript and the tools used to build for the web." },
+  { n: "3", title: "Learning backend & databases", tag: "BACKEND", text: "Exploring Node.js, Firebase and how applications manage data and communicate with services." },
+  { n: "4", title: "Growing towards AI engineering", tag: "LONG-TERM DIRECTION", text: "Studying Artificial Intelligence and Machine Learning, with the long-term aim of becoming an AI Engineer." }
 ];
 
 const faqs = [
@@ -306,12 +306,10 @@ export default function Home() {
             <div className="faq-list">
               {faqs.map((faq, index) => (
                 <div className={"faq-item " + (activeFaq === index ? "faq-active" : "")} key={faq.q}>
-                  <button className="faq-question" onClick={() => setActiveFaq(activeFaq === index ? null : index)} aria-expanded={activeFaq === index}>
-                    <span><small>0{index + 1}</small>{faq.q}</span><ChevronDown size={19} />
-                  </button>
-                  <AnimatePresence initial={false}>
-                    {activeFaq === index && <motion.div className="faq-answer" initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.25 }}><p>{faq.a}</p></motion.div>}
-                  </AnimatePresence>
+                  <div className="faq-question">
+                    <span><CircleHelp size={14} />{faq.q}</span>
+                  </div>
+                  <div className="faq-answer"><p>{faq.a}</p></div>
                 </div>
               ))}
             </div>
