@@ -254,7 +254,7 @@ export default function Home() {
           </section>
 
           <section className="skills-section section-wrap" id="skills">
-            <SectionHeading eyebrow="MY TOOLKIT" title="Skills &" accent="expertise." description="A growing toolkit built through study, experimentation and hands-on projects. No inflated ratings — just an honest learning journey." />
+            <SectionHeading eyebrow="MY TOOLKIT" title="Skills &" accent="Expertise" description="A growing toolkit built through study, experimentation and hands-on projects. No inflated ratings — just an honest learning journey." />
             <div className="skills-grid">
               {skills.map((skill, index) => {
                 const Icon = skill.icon;
@@ -272,7 +272,7 @@ export default function Home() {
 
           <section className="services-section" id="services">
             <div className="section-wrap">
-              <SectionHeading eyebrow="WHAT I ENJOY BUILDING" title="Services &" accent="focus." description="Areas I am actively exploring and developing through coursework and personal projects." />
+              <SectionHeading eyebrow="WHAT I ENJOY BUILDING" title="My" accent="Services" description="Areas I am actively exploring and developing through coursework and personal projects." />
               <div className="services-grid">
                 {services.map((service, index) => {
                   const Icon = service.icon;
@@ -290,7 +290,7 @@ export default function Home() {
           </section>
 
           <section className="timeline-section section-wrap" id="timeline">
-            <SectionHeading eyebrow="THE ROAD SO FAR" title="Learning" accent="timeline." description="A realistic view of what I am learning now and the direction I am working towards." />
+            <SectionHeading eyebrow="THE ROAD SO FAR" title="Learning" accent="Journey" description="A realistic view of what I am learning now and the direction I am working towards." />
             <div className="timeline">
               {journey.map((item, index) => (
                 <motion.div className="timeline-item" key={item.n} initial={{ opacity: 0, x: index % 2 === 0 ? -18 : 18 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
@@ -302,7 +302,7 @@ export default function Home() {
           </section>
 
           <section className="faq-section section-wrap" id="faq">
-            <SectionHeading eyebrow="GOOD QUESTIONS" title="Frequently" accent="asked." description="A few quick answers about my interests, learning and collaboration." />
+            <SectionHeading eyebrow="GOOD QUESTIONS" title="FAQ" accent="" description="A few quick answers about my interests, learning and collaboration." />
             <div className="faq-list">
               {faqs.map((faq, index) => (
                 <div className={"faq-item " + (activeFaq === index ? "faq-active" : "")} key={faq.q}>
@@ -322,7 +322,7 @@ export default function Home() {
               <div className="contact-orb" />
               <div className="contact-copy">
                 <p className="eyebrow"><i /> GET IN TOUCH</p>
-                <h2>Have an idea?<br /><span>Let&apos;s connect.</span></h2>
+                <h2>Get in <span>Touch.</span></h2>
                 <p>I&apos;m open to thoughtful conversations, learning opportunities and collaborations. Reach out through either of the links.</p>
               </div>
               <div className="contact-actions">
