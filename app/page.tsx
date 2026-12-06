@@ -228,7 +228,7 @@ export default function Home() {
               <div className="profile-ring profile-ring-two" />
               <div className="profile-ring profile-ring-three" />
               <div className="hero-portrait">
-                <img src="/IMG_20261130_182528.jpg" alt="Aman Kumar Jha" />
+                <img src="https://raw.githubusercontent.com/amanjha-x07/about-me/main/public/IMG_20261130_182528.jpg" alt="Aman Kumar Jha" />
               </div>
               <div className="profile-chip"><i className="status-dot" /> OPEN TO WORK</div>
               <div className="profile-float profile-float-top"><BrainCircuit size={16} /> AI &amp; ML</div>
