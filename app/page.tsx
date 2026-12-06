@@ -212,6 +212,7 @@ export default function Home() {
               <motion.div className="hero-actions" initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.48 }}>
                 <a className="button-primary" href="#contact">Get in touch <ArrowUpRight size={17} /></a>
                 <a className="button-ghost" href="#skills">Explore skills <ArrowDown size={16} /></a>
+                <a className="button-ghost" href="https://amanjha-x07.github.io/aman-portfolio/" target="_blank" rel="noreferrer">View Portfolio <ArrowUpRight size={16} /></a>
               </motion.div>
               <motion.div className="hero-socials" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.6 }}>
                 <span>FIND ME ON</span>
