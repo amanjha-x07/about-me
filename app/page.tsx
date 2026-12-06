@@ -200,7 +200,7 @@ export default function Home() {
               </motion.div>
               <motion.p className="hero-greeting" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.02 }}>Hey, I&apos;m</motion.p>
               <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1 }}>
-                Aman Kumar<br /><span>Jha<span className="hero-period">.</span></span>
+                Aman Kumar Jha<span className="hero-period">.</span>
               </motion.h1>
               <motion.div className="hero-role" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.25 }}>
                 <span className="role-prefix">AI &amp; ML •</span><Typewriter />
