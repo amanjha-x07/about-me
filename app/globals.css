@@ -433,3 +433,67 @@
     grid-row: 2;
   }
 }
+
+
+/* Layout correction: stable desktop hero columns and centered FAQ block */
+@media (min-width: 681px) {
+  .hero {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    grid-template-areas: "portrait intro" "cue cue";
+    align-items: center;
+    column-gap: clamp(24px, 4vw, 64px);
+    row-gap: 0;
+  }
+  .hero-visual {
+    grid-area: portrait;
+    width: 100%;
+    min-width: 0;
+    min-height: 420px;
+    flex: none;
+    justify-self: center;
+    align-self: center;
+    order: initial;
+    transform: none !important;
+  }
+  .hero-copy {
+    grid-area: intro;
+    width: 100%;
+    max-width: 620px;
+    min-width: 0;
+    justify-self: stretch;
+    align-self: center;
+    order: initial;
+  }
+  .hero .scroll-cue {
+    grid-area: cue;
+    position: absolute;
+    left: 0;
+    bottom: 35px;
+  }
+  .hero h1 {
+    font-size: clamp(40px, 5.2vw, 76px);
+    overflow-wrap: anywhere;
+  }
+  .hero-portrait {
+    width: min(288px, 72%);
+    height: auto;
+    aspect-ratio: 1;
+  }
+  .profile-ring-one { width: min(330px, 84%); height: auto; aspect-ratio: 1; }
+  .profile-ring-two { width: min(370px, 94%); height: auto; aspect-ratio: 1; }
+  .profile-ring-three { width: min(410px, 104%); height: auto; aspect-ratio: 1; }
+}
+.faq-list {
+  width: min(100%, 768px);
+  margin-inline: auto;
+}
+@media (min-width: 681px) and (max-width: 900px) {
+  .hero { column-gap: 22px; padding-top: 120px; }
+  .hero h1 { font-size: clamp(38px, 5vw, 54px); }
+  .hero-visual { min-height: 360px; }
+  .hero-portrait { width: min(230px, 70%); }
+  .profile-ring-one { width: min(280px, 86%); }
+  .profile-ring-two { width: min(315px, 96%); }
+  .profile-ring-three { width: min(350px, 106%); }
+}
