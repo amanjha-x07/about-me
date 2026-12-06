@@ -402,3 +402,34 @@
   .contact-actions{display:flex;flex-direction:column;align-items:stretch}
   .site-footer{border-top:1px solid rgba(255,255,255,.07)}
 }
+
+
+/* Desktop hero: keep portrait and intro side by side at every desktop/tablet width */
+@media (min-width: 681px) {
+  .hero {
+    display: grid !important;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    column-gap: clamp(28px, 5vw, 76px);
+  }
+  .hero-visual {
+    grid-column: 1;
+    grid-row: 1;
+    order: 0;
+    width: 100%;
+    min-width: 0;
+    flex: initial;
+    justify-self: center;
+  }
+  .hero-copy {
+    grid-column: 2;
+    grid-row: 1;
+    order: 0;
+    width: 100%;
+    min-width: 0;
+  }
+  .hero .scroll-cue {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
