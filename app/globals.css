@@ -377,3 +377,28 @@
   .skill-icon.skill-ring{width:40px;height:40px}
   .service-card{min-height:136px}
 }
+
+
+/* Reference-matched mobile refinements from the supplied full-page screenshots */
+@media(max-width:680px){
+  .hero-copy{ text-align:left; align-items:stretch; width:min(100%,355px); margin-inline:auto; }
+  .hero-greeting{ text-align:left; }
+  .hero h1{ text-align:left; white-space:nowrap; font-size:clamp(38px,10.5vw,49px); }
+  .hero-role{ justify-content:flex-start; }
+  .hero-bio-lines{ text-align:left; }
+  .hero-actions{ justify-content:flex-start; }
+  .hero-socials{ justify-content:flex-start; }
+  .timeline-card>small{display:none}
+  .timeline-card{min-height:72px;display:flex;flex-direction:column;justify-content:center}
+  .faq-list{max-width:calc(100% - 28px);margin-inline:auto}
+  .faq-item{background:rgba(22,22,22,.92);border-color:rgba(255,255,255,.035)}
+  .faq-question{padding:13px 0}
+  .faq-question>span{display:flex;align-items:center;gap:9px}
+  .faq-question svg{flex:0 0 auto;color:var(--gold)}
+  .faq-answer p{margin:0 0 13px 23px}
+  .contact-panel{display:flex;flex-direction:column;text-align:center}
+  .contact-copy{width:100%}
+  .contact-copy h2{margin-inline:auto}
+  .contact-actions{display:flex;flex-direction:column;align-items:stretch}
+  .site-footer{border-top:1px solid rgba(255,255,255,.07)}
+}
