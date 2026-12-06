@@ -315,17 +315,22 @@ export default function Home() {
           </section>
 
           <section className="contact-section section-wrap" id="contact">
-            <div className="contact-panel">
+            <div className="contact-panel contact-panel-form">
               <div className="contact-orb" />
               <div className="contact-copy">
                 <p className="eyebrow"><i /> GET IN TOUCH</p>
-                <h2>Get in <span>Touch.</span></h2>
-                <p>I&apos;m open to thoughtful conversations, learning opportunities and collaborations. Reach out through either of the links.</p>
+                <h2>Get in <span>Touch</span></h2>
+                <p className="contact-subtitle">Let&apos;s work together</p>
               </div>
-              <div className="contact-actions">
-                <a className="button-primary" href="https://www.linkedin.com/in/aman-kumar-jha07/" target="_blank" rel="noreferrer"><Linkedin size={17} /> Message on LinkedIn <ArrowUpRight size={16} /></a>
-                <a className="button-ghost" href="https://github.com/amanjha-x07" target="_blank" rel="noreferrer"><Github size={17} /> Find me on GitHub <ArrowUpRight size={16} /></a>
-              </div>
+              <form className="contact-form" action="https://formspree.io/f/mljnelzr" method="POST">
+                <label htmlFor="contact-name">Your Name</label>
+                <input id="contact-name" name="name" type="text" placeholder="Your Name" autoComplete="name" required />
+                <label htmlFor="contact-phone">Phone Number</label>
+                <input id="contact-phone" name="phone" type="tel" placeholder="Phone Number" autoComplete="tel" required />
+                <label htmlFor="contact-message">Message</label>
+                <textarea id="contact-message" name="message" placeholder="Message" rows={5} required />
+                <button className="button-primary contact-submit" type="submit">Send Message <ArrowUpRight size={17} /></button>
+              </form>
             </div>
           </section>
         </main>
