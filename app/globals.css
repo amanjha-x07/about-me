@@ -499,3 +499,54 @@
   .profile-ring-two { width: min(315px, 96%); }
   .profile-ring-three { width: min(350px, 106%); }
 }
+
+
+/* Larger animated motto and the reference-style contact form */
+.motto-inner .motto-animated-line{
+  font-size:clamp(48px,7.2vw,78px);
+  line-height:1.12;
+  letter-spacing:-.055em;
+}
+.motto-inner .motto-animated-line>span{font-size:1em;min-width:0}
+.contact-panel-form{
+  display:grid;
+  grid-template-columns:minmax(220px,.8fr) minmax(300px,1.2fr);
+  align-items:start;
+  gap:clamp(28px,5vw,70px);
+}
+.contact-panel-form .contact-copy{align-self:center}
+.contact-panel-form .contact-copy h2{font-size:clamp(42px,5.5vw,64px)}
+.contact-panel-form .contact-subtitle{
+  margin:14px 0 0;
+  color:var(--bright);
+  font-size:clamp(18px,2.2vw,24px);
+  font-weight:650;
+  letter-spacing:-.025em;
+}
+.contact-form{position:relative;z-index:1;display:flex;flex-direction:column;gap:9px;width:100%}
+.contact-form label{margin-top:7px;color:#d8d4cb;font-size:12px;font-weight:650}
+.contact-form input,.contact-form textarea{
+  width:100%;min-height:48px;padding:13px 15px;
+  border:1px solid rgba(255,255,255,.13);border-radius:7px;
+  outline:none;background:rgba(8,9,11,.72);color:var(--text);
+  font:inherit;font-size:13px;resize:vertical;transition:border-color .2s,box-shadow .2s;
+}
+.contact-form textarea{min-height:125px}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#777b83}
+.contact-form input:focus,.contact-form textarea:focus{
+  border-color:rgba(242,173,67,.7);box-shadow:0 0 0 3px rgba(242,173,67,.08)
+}
+.contact-submit{align-self:flex-start;margin-top:9px;border:0;cursor:pointer}
+@media(max-width:680px){
+  .motto-inner .motto-animated-line{font-size:clamp(39px,9vw,53px);line-height:1.15}
+  .motto-inner .motto-animated-line>span{font-size:1em;min-width:0}
+  .contact-panel-form{display:flex;flex-direction:column;align-items:stretch;gap:24px;text-align:left}
+  .contact-panel-form .contact-copy{text-align:center}
+  .contact-panel-form .contact-copy h2{font-size:clamp(36px,9vw,46px)}
+  .contact-panel-form .contact-subtitle{font-size:19px}
+  .contact-form{width:100%;gap:8px}
+  .contact-form label{text-align:left;font-size:11px}
+  .contact-form input{min-height:45px}
+  .contact-form textarea{min-height:110px}
+  .contact-submit{align-self:stretch;width:100%}
+}
