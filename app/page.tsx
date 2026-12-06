@@ -195,7 +195,7 @@ export default function Home() {
           <section className="hero section-wrap" id="home">
             <div className="hero-copy">
               <motion.div className="availability-pill" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.95 }}>
-                <i className="status-dot" /> OPEN TO LEARNING & COLLABORATION
+                <i className="status-dot" /> OPEN TO WORK
               </motion.div>
               <motion.p className="hero-greeting" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.02 }}>Hey, I&apos;m</motion.p>
               <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1 }}>
@@ -230,7 +230,7 @@ export default function Home() {
               <div className="hero-portrait">
                 <img src="/IMG_20261130_182528.jpg" alt="Aman Kumar Jha" />
               </div>
-              <div className="profile-chip"><i className="status-dot" /> OPEN TO LEARN</div>
+              <div className="profile-chip"><i className="status-dot" /> OPEN TO WORK</div>
               <div className="profile-float profile-float-top"><BrainCircuit size={16} /> AI &amp; ML</div>
               <div className="profile-float profile-float-bottom"><Code2 size={16} /> BUILDING WITH CODE</div>
             </motion.div>
