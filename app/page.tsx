@@ -303,8 +303,8 @@ export default function Home() {
           <section className="faq-section section-wrap" id="faq">
             <SectionHeading eyebrow="GOOD QUESTIONS" title="FAQ" accent="" description="A few quick answers about my interests, learning and collaboration." />
             <div className="faq-list">
-              {faqs.map((faq, index) => (
-                <div className={"faq-item " + (activeFaq === index ? "faq-active" : "")} key={faq.q}>
+              {faqs.map((faq) => (
+                <div className="faq-item" key={faq.q}>
                   <div className="faq-question">
                     <span><CircleHelp size={14} />{faq.q}</span>
                   </div>
