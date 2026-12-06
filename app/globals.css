@@ -244,3 +244,136 @@
 
 .ambient-three{top:2100px;left:35%;width:420px;height:420px;background:#9a6428;opacity:.055}
 @media(max-width:680px){.ambient-three{top:1850px;left:18%;width:300px;height:300px}}
+
+
+/* Mobile reference match: centered portrait-led hero and compact section grids */
+@media(max-width:680px){
+  .site-header{
+    top:8px;left:50%;width:calc(100% - 22px);min-height:46px;height:46px;
+    padding:0 10px;border-radius:12px;gap:8px;
+  }
+  .brand{font-size:11px;letter-spacing:-.02em;gap:0;white-space:nowrap}
+  .brand-mark{display:none}
+  .desktop-nav{display:flex;flex:1;justify-content:space-between;gap:5px;margin-left:8px}
+  .desktop-nav a{font-size:6.5px;letter-spacing:.12em;padding:6px 0;color:#a6a6a6}
+  .header-cta,.mobile-menu-button{display:none}
+  .hero{
+    min-height:0;height:auto;display:flex;flex-direction:column;align-items:center;
+    gap:0;padding:82px 0 0;position:relative;
+  }
+  .hero-visual{
+    order:0;width:100%;min-height:286px;height:286px;margin:0;
+    flex:0 0 286px;display:grid;place-items:center;
+  }
+  .hero-portrait{width:206px;height:206px;padding:5px;border-radius:13px}
+  .hero-portrait img{border-radius:9px;object-position:center 30%}
+  .profile-ring-one{width:250px;height:250px}
+  .profile-ring-two{width:278px;height:278px}
+  .profile-ring-three{width:306px;height:306px}
+  .profile-glow{width:245px;height:245px;filter:blur(65px)}
+  .profile-chip{bottom:20px;padding:8px 15px;font-size:8px;letter-spacing:.04em}
+  .profile-float{display:none}
+  .hero-copy{
+    order:1;width:100%;max-width:none;padding:0 14px;text-align:center;
+    display:flex;flex-direction:column;align-items:center;
+  }
+  .availability-pill{display:none}
+  .hero-greeting{margin:15px 0 5px;font-size:13px;color:#aaa;letter-spacing:0}
+  .hero h1{
+    margin:0;font-size:clamp(39px,10.8vw,48px);line-height:1.05;
+    letter-spacing:-.065em;white-space:nowrap;color:#f7f5f0;
+  }
+  .hero h1>span{color:inherit}
+  .hero-period{color:var(--bright)}
+  .hero-role{justify-content:center;gap:7px;min-height:27px;margin-top:10px;font-size:13px}
+  .role-prefix{font-size:12px}
+  .typewriter-text{min-width:0}
+  .hero-bio-lines{max-width:100%;gap:7px;margin-top:13px}
+  .hero-bio-lines p{font-size:9px;line-height:1.65;color:#a0a0a0}
+  .hero-actions{justify-content:center;gap:9px;margin-top:20px}
+  .button-primary,.button-ghost{min-height:38px;padding:0 15px;border-radius:22px;font-size:9px}
+  .hero-socials{justify-content:center;gap:10px;margin-top:20px}
+  .hero-socials>span{display:none}
+  .hero-socials a{width:36px;height:36px;border-radius:9px}
+  .scroll-cue{display:none}
+  .motto-band{border:0;background:transparent}
+  .motto-inner{min-height:390px;padding-top:0;padding-bottom:0;justify-content:flex-end}
+  .motto-tag{margin-bottom:18px;padding:6px 11px;border:0;border-radius:30px;background:rgba(242,173,67,.07);font-size:7px}
+  .motto-animated-line{font-size:clamp(29px,7vw,37px);line-height:1.2}
+  .motto-animated-line>span{min-width:0;font-size:.48em}
+  .motto-inner small{margin-top:20px;font-size:7px;letter-spacing:.16em}
+  .stats-section{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding-top:22px;padding-bottom:24px}
+  .stat-card{min-height:78px;align-items:center;text-align:center;justify-content:center;padding:10px 4px;gap:4px;border-radius:11px}
+  .stat-icon{position:static;margin-bottom:1px}
+  .stat-icon svg{width:14px;height:14px}
+  .stat-card strong{font-size:14px}
+  .stat-card small{font-size:7px;line-height:1.3}
+  .skills-section,.faq-section{padding-top:35px;padding-bottom:55px}
+  .section-heading{margin-bottom:26px}
+  .section-heading .eyebrow{display:none}
+  .section-heading h2{font-size:clamp(28px,6.7vw,36px);line-height:1.1}
+  .section-description{margin-top:7px;font-size:9px;line-height:1.5}
+  .skills-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+  .skill-card{min-height:112px;padding:10px 5px;gap:7px;border-radius:12px}
+  .skill-icon.skill-ring{width:46px;height:46px;box-shadow:none}
+  .skill-icon.skill-ring::after{inset:-4px}
+  .skill-icon svg{width:17px;height:17px}
+  .skill-card h3{font-size:8px;line-height:1.35;margin:0 0 3px}
+  .skill-card p{font-size:7px}
+  .skill-arrow{display:none}
+  .skills-footnote{font-size:8px;text-align:center;margin-top:17px}
+  .services-section{padding:45px 0;border:0;background:transparent}
+  .services-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .service-card{min-height:145px;padding:13px 7px;border-radius:12px}
+  .service-icon{width:28px;height:28px;margin:0 auto 9px}
+  .service-icon svg{width:19px;height:19px}
+  .service-number{display:none}
+  .service-card h3{font-size:9px;line-height:1.35;margin:5px 0}
+  .service-card p{font-size:7px;line-height:1.45}
+  .timeline-section{padding:50px 0 45px}
+  .timeline-section .section-heading{margin-bottom:30px}
+  .timeline{max-width:none}
+  .timeline:before{left:17px}
+  .timeline-item{gap:10px;margin-bottom:16px}
+  .timeline-marker{width:36px;height:36px;font-size:9px;flex-basis:36px}
+  .timeline-card{padding:13px 14px;border-radius:12px}
+  .timeline-card>small{font-size:7px}
+  .timeline-card h3{font-size:10px;margin:5px 0}
+  .timeline-card p{font-size:8px;line-height:1.5}
+  .faq-section{border:0}
+  .faq-list{gap:8px}
+  .faq-item{padding:0 12px;border-radius:11px}
+  .faq-question{padding:13px 0;font-size:9px}
+  .faq-question>span{gap:8px}
+  .faq-question small{font-size:7px}
+  .faq-answer p{font-size:8px;line-height:1.55;margin:0 0 13px 22px}
+  .contact-section{padding:30px 0 55px}
+  .contact-panel{min-height:0;padding:26px 18px;gap:20px;border-radius:13px}
+  .contact-copy .eyebrow{display:none}
+  .contact-copy h2{font-size:30px;text-align:center}
+  .contact-copy>p:last-child{font-size:9px;line-height:1.6;text-align:center;margin-top:10px}
+  .contact-actions{width:100%;gap:8px}
+  .contact-actions a{width:100%;min-height:38px}
+  .site-footer{min-height:76px;padding:16px 0;gap:10px}
+  .footer-brand{font-size:10px}
+  .footer-brand .brand-mark{display:none}
+  .site-footer>p{font-size:7px}
+  .footer-right{gap:10px}
+  .footer-right svg{width:13px;height:13px}
+}
+@media(max-width:380px){
+  .site-header{width:calc(100% - 14px);padding-inline:7px}
+  .brand{font-size:9px}
+  .desktop-nav{gap:3px;margin-left:5px}
+  .desktop-nav a{font-size:5.8px;letter-spacing:.08em}
+  .hero h1{font-size:clamp(34px,10.4vw,40px)}
+  .hero-portrait{width:190px;height:190px}
+  .hero-visual{height:270px;min-height:270px;flex-basis:270px}
+  .profile-ring-one{width:232px;height:232px}
+  .profile-ring-two{width:258px;height:258px}
+  .profile-ring-three{width:284px;height:284px}
+  .motto-inner{min-height:330px}
+  .skill-card{min-height:100px}
+  .skill-icon.skill-ring{width:40px;height:40px}
+  .service-card{min-height:136px}
+}
