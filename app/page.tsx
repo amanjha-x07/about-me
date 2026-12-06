@@ -5,7 +5,7 @@ import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import {
   ArrowDown, ArrowUpRight, BrainCircuit, Code2, Github, Linkedin,
   Menu, X, Sparkles, Cpu, Layers3, Lightbulb, Workflow, ShieldCheck, CircleHelp,
-  Terminal, ChevronDown, GraduationCap, Rocket, Blocks, MessageCircle,
+  Terminal, GraduationCap, Rocket, Blocks, MessageCircle,
   BookOpen, GitBranch, ExternalLink
 } from "lucide-react";
 
@@ -136,7 +136,6 @@ export default function Home() {
   const [loading, setLoading] = useState(true);
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [activeFaq, setActiveFaq] = useState<number | null>(0);
 
   useEffect(() => {
     const timer = window.setTimeout(() => setLoading(false), 1500);
