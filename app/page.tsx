@@ -18,11 +18,15 @@ const skills = [
   { name: "Python", group: "Programming", icon: Terminal },
   { name: "Java", group: "Programming", icon: Code2 },
   { name: "React", group: "Frontend", icon: Layers3 },
+  { name: "Next.js", group: "Frontend", icon: Blocks },
+  { name: "Tailwind CSS", group: "Frontend", icon: Layers3 },
   { name: "TypeScript", group: "Frontend", icon: Code2 },
   { name: "Node.js", group: "Backend", icon: Workflow },
   { name: "Firebase", group: "Backend", icon: ShieldCheck },
+  { name: "Supabase & PostgreSQL", group: "Data & Backend", icon: Blocks },
+  { name: "Vercel", group: "Deployment", icon: Rocket },
   { name: "Git & GitHub", group: "Tools", icon: Github },
-  { name: "Generative AI", group: "AI / ML", icon: BrainCircuit }
+  { name: "Google Gemini API", group: "AI / ML", icon: BrainCircuit }
 ];
 
 const services = [
@@ -34,12 +38,12 @@ const services = [
 const journey = [
   { n: "1", title: "Started with the fundamentals", tag: "FOUNDATION", text: "Building a foundation in programming, logic and problem-solving through regular practice." },
   { n: "2", title: "Exploring frontend development", tag: "WEB DEVELOPMENT", text: "Learning how interfaces work with React, TypeScript and the tools used to build for the web." },
-  { n: "3", title: "Learning backend & databases", tag: "BACKEND", text: "Exploring Node.js, Firebase and how applications manage data and communicate with services." },
-  { n: "4", title: "Growing towards AI engineering", tag: "LONG-TERM DIRECTION", text: "Studying Artificial Intelligence and Machine Learning, with the long-term aim of becoming an AI Engineer." }
+  { n: "3", title: "Building with backend & data", tag: "BACKEND & DATA", text: "Applying backend, authentication, and database concepts with Node.js, Supabase, PostgreSQL, and Firebase." },
+  { n: "4", title: "Building WorldBrief", tag: "CURRENT PROJECT", text: "Developing a personalized global news platform using Next.js, React, TypeScript, Supabase, and AI integrations while continuing to grow towards AI engineering." }
 ];
 
 const faqs = [
-  { q: "What technologies are you learning?", a: "I am building my toolkit around Python, Java, React, TypeScript, Node.js, Firebase, Git and Generative AI. I am still learning and improving my fundamentals." },
+  { q: "What technologies are you learning?", a: "My current toolkit includes Python, Java, React, Next.js, TypeScript, Tailwind CSS, Node.js, Supabase, Firebase, PostgreSQL, GitHub, Vercel, and the Google Gemini API. I continue to strengthen my fundamentals." },
   { q: "Are you available for remote work?", a: "I am currently focused on my studies and building projects. For learning opportunities or collaboration, the best way to reach me is through LinkedIn." },
   { q: "How long does a project take?", a: "It depends on the scope and features. I prefer to understand the requirements first, then plan realistic milestones rather than promise a fixed timeline too early." },
   { q: "Do you provide support after launch?", a: "For projects I build, I aim to test carefully and improve them based on feedback. The exact support depends on the project and our agreed scope." }
@@ -206,8 +210,8 @@ export default function Home() {
               </motion.div>
               <motion.div className="hero-description hero-bio-lines" initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.35 }}>
                 <p>Studying Artificial Intelligence and Machine Learning at IES College of Technology, Bhopal.</p>
-                <p>Curious about Python, Java, modern web technologies, and practical AI applications.</p>
-                <p>Focused on strong fundamentals, building useful things, and improving one step at a time.</p>
+                <p>Exploring Python, Java, modern web technologies, and practical AI integration through hands-on projects.</p>
+                <p>Currently building WorldBrief, a personalized global news platform, while strengthening programming and problem-solving fundamentals.</p>
               </motion.div>
               <motion.div className="hero-actions" initial={{ opacity: 0, y: 15 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.48 }}>
                 <a className="button-primary" href="#contact">Get in touch <ArrowUpRight size={17} /></a>
@@ -248,7 +252,7 @@ export default function Home() {
           <section className="stats-section section-wrap" aria-label="At a glance">
             <div className="stat-card"><span className="stat-icon"><Rocket size={19} /></span><strong>2026</strong><small>Learning & building</small></div>
             <div className="stat-card"><span className="stat-icon"><BrainCircuit size={19} /></span><strong>AI + ML</strong><small>Study focus</small></div>
-            <div className="stat-card"><span className="stat-icon"><Blocks size={19} /></span><strong>08</strong><small>Tools &amp; technologies explored</small></div>
+            <div className="stat-card"><span className="stat-icon"><Blocks size={19} /></span><strong>12</strong><small>Tools &amp; technologies explored</small></div>
             <div className="stat-card"><span className="stat-icon"><BookOpen size={19} /></span><strong>Always</strong><small>Learning mindset</small></div>
           </section>
 
